@@ -1,0 +1,25 @@
+# Datasets, starter kits and run outputs (kept locally, never committed)
+dev/
+dev-answer/
+out/
+output/
+generator/
+starter-duckdb/
+
+# Rust build artifacts (from the rust-pipeline branch, when checked out here)
+target/
+generator/target/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Editors
+.idea/
+.vscode/
